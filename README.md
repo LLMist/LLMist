@@ -1,5 +1,10 @@
 ## Hi there 👋
 
+Born for AI-native, crafting uniquely creative apps.
+AIネイティブのために生まれ、唯一無二のアプリを創る。
+AI 네이티브를 위해 태어나, 독창적인 앱을 만들다.
+原生於 AI，創造於獨特。
+
 <!--
 **LLMist/LLMist** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
